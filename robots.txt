@@ -1,5 +1,2 @@
 User-agent: *
-Disallow: /Common_Everything/
-Allow: /dividend-survival-log/
-
-Sitemap: https://khs0221.github.io/dividend-survival-log/sitemap.xml
+Disallow: /
